@@ -3,6 +3,7 @@ const overlay = document.querySelector(".mobile-overlay");
 const menuToggle = document.querySelector(".menu-toggle");
 const closeToggle = document.querySelector(".close-toggle");
 const accordionGroups = document.querySelectorAll(".accordion-group");
+const scrollProgressBar = document.querySelector(".scroll-progress-bar");
 const siteHeader = document.querySelector(".site-header");
 const divisionsTrigger = document.querySelector(".nav-trigger");
 const megaDropdown = document.querySelector(".mega-dropdown");
@@ -43,6 +44,16 @@ const scheduleMegaClose = () => {
   }, 150);
 };
 
+const updateScrollProgress = () => {
+  if (!scrollProgressBar) {
+    return;
+  }
+
+  const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollableHeight <= 0 ? 0 : window.scrollY / scrollableHeight;
+  scrollProgressBar.style.transform = `scaleX(${Math.min(Math.max(progress, 0), 1)})`;
+};
+
 menuToggle?.addEventListener("click", () => {
   setMenuState(true);
 });
@@ -61,6 +72,11 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && overlay?.classList.contains("is-open")) {
     setMenuState(false);
   }
+
+  if (event.key === "Escape" && megaDropdown?.classList.contains("is-open")) {
+    clearMegaCloseTimeout();
+    setMegaState(false);
+  }
 });
 
 accordionGroups.forEach((group) => {
@@ -78,11 +94,27 @@ divisionsTrigger?.addEventListener("mouseenter", () => {
   setMegaState(true);
 });
 
+divisionsTrigger?.addEventListener("focus", () => {
+  clearMegaCloseTimeout();
+  setMegaState(true);
+});
+
 siteHeader?.addEventListener("mouseleave", () => {
   scheduleMegaClose();
 });
 
+siteHeader?.addEventListener("focusout", (event) => {
+  if (!siteHeader.contains(event.relatedTarget)) {
+    scheduleMegaClose();
+  }
+});
+
 megaDropdown?.addEventListener("mouseenter", () => {
+  clearMegaCloseTimeout();
+  setMegaState(true);
+});
+
+megaDropdown?.addEventListener("focusin", () => {
   clearMegaCloseTimeout();
   setMegaState(true);
 });
@@ -96,4 +128,9 @@ window.addEventListener("resize", () => {
     clearMegaCloseTimeout();
     setMegaState(false);
   }
+
+  updateScrollProgress();
 });
+
+window.addEventListener("scroll", updateScrollProgress, { passive: true });
+updateScrollProgress();
