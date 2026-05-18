@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Institutional Navigation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-shell">
+        <a class="logo" href="#" aria-label="Company home">COMPANY</a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="#" class="nav-link">About</a>
+          <a href="#" class="nav-link">Ecosystem</a>
+          <a href="#" class="nav-link is-active" aria-current="page">Sports</a>
+          <a href="#" class="nav-link">Media</a>
+          <a href="#" class="nav-link">Music Infrastructure</a>
+          <a href="#" class="nav-link">Innovations</a>
+          <a href="#" class="nav-link">Venture Platform</a>
+          <a href="#" class="nav-link">Insights</a>
+        </nav>
+
+        <a class="desktop-cta" href="#">Explore the Ecosystem</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-panel"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shell">
+          <p class="hero-eyebrow">Multi-Division Institutional Platform</p>
+          <h1 class="hero-title" id="hero-title">
+            Architecture Across Sport, Media, Technology and Culture
+          </h1>
+          <p class="hero-subtext">
+            A unified institutional framework for building durable platforms across connected
+            sectors.
+          </p>
+
+          <div class="hero-links" aria-label="Hero actions">
+            <a href="#" class="hero-link">Explore the Ecosystem</a>
+            <span class="hero-divider" aria-hidden="true"></span>
+            <a href="#" class="hero-link">View Divisions</a>
+          </div>
+        </div>
+
+        <div class="hero-rule" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <aside class="mobile-overlay" id="mobile-panel" aria-hidden="true">
+      <div class="mobile-panel">
+        <div class="mobile-panel-header">
+          <a class="logo" href="#" aria-label="Company home">COMPANY</a>
+
+          <button class="close-toggle" type="button" aria-label="Close navigation menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <p class="current-section">Sports Division</p>
+
+        <nav class="mobile-nav" aria-label="Mobile primary navigation">
+          <div class="accordion-group">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Company</span>
+              <span class="accordion-arrow" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <a href="#" class="accordion-link">About</a>
+                <a href="#" class="accordion-link">Leadership</a>
+                <a href="#" class="accordion-link">Contact</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-group is-open">
+            <button class="accordion-trigger" type="button" aria-expanded="true">
+              <span>Divisions</span>
+              <span class="accordion-arrow" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <a href="#" class="accordion-link">Ecosystem</a>
+                <a href="#" class="accordion-link is-active" aria-current="page">Sports</a>
+                <a href="#" class="accordion-link">Media</a>
+                <a href="#" class="accordion-link">Music Infrastructure</a>
+                <a href="#" class="accordion-link">Innovations</a>
+                <a href="#" class="accordion-link">Venture Platform</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-group">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Platforms</span>
+              <span class="accordion-arrow" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <a href="#" class="accordion-link">Platform Overview</a>
+                <a href="#" class="accordion-link">Products</a>
+                <a href="#" class="accordion-link">Capabilities</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-group">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Editorial</span>
+              <span class="accordion-arrow" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <a href="#" class="accordion-link">Insights</a>
+                <a href="#" class="accordion-link">Reports</a>
+                <a href="#" class="accordion-link">Newsroom</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-group">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Institutional</span>
+              <span class="accordion-arrow" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <a href="#" class="accordion-link">Governance</a>
+                <a href="#" class="accordion-link">Partnerships</a>
+                <a href="#" class="accordion-link">Careers</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <a class="mobile-cta" href="#">Explore the Ecosystem</a>
+      </div>
+    </aside>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
