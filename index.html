@@ -19,7 +19,14 @@
 
         <nav class="desktop-nav" aria-label="Primary">
           <a href="#" class="nav-link">About</a>
-          <a href="#" class="nav-link">Ecosystem</a>
+          <button
+            class="nav-link nav-trigger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="divisions-dropdown"
+          >
+            Divisions
+          </button>
           <a href="#" class="nav-link is-active" aria-current="page">Sports</a>
           <a href="#" class="nav-link">Media</a>
           <a href="#" class="nav-link">Music Infrastructure</a>
@@ -42,6 +49,31 @@
           <span></span>
         </button>
       </div>
+
+      <div class="mega-dropdown" id="divisions-dropdown" aria-hidden="true">
+        <div class="mega-dropdown-shell">
+          <a href="#" class="division-card is-active" aria-current="page">
+            <span class="division-card-title">Sports</span>
+            <span class="division-card-copy">Competitive platforms and institutional sport.</span>
+          </a>
+          <a href="#" class="division-card">
+            <span class="division-card-title">Media</span>
+            <span class="division-card-copy">Publishing systems for modern audience reach.</span>
+          </a>
+          <a href="#" class="division-card">
+            <span class="division-card-title">Music Infrastructure</span>
+            <span class="division-card-copy">Infrastructure for rights, distribution and growth.</span>
+          </a>
+          <a href="#" class="division-card">
+            <span class="division-card-title">Innovations</span>
+            <span class="division-card-copy">Applied research and product development initiatives.</span>
+          </a>
+          <a href="#" class="division-card">
+            <span class="division-card-title">Venture Platform</span>
+            <span class="division-card-copy">Capital formation and venture-building support.</span>
+          </a>
+        </div>
+      </div>
     </header>
 
     <main>
@@ -52,8 +84,7 @@
             Architecture Across Sport, Media, Technology and Culture
           </h1>
           <p class="hero-subtext">
-            A unified institutional framework for building durable platforms across connected
-            sectors.
+            Institutional platforms across divisions.
           </p>
 
           <div class="hero-links" aria-label="Hero actions">
@@ -102,7 +133,7 @@
             </button>
             <div class="accordion-panel">
               <div class="accordion-panel-inner">
-                <a href="#" class="accordion-link">Ecosystem</a>
+                <a href="#" class="accordion-link">Divisions Overview</a>
                 <a href="#" class="accordion-link is-active" aria-current="page">Sports</a>
                 <a href="#" class="accordion-link">Media</a>
                 <a href="#" class="accordion-link">Music Infrastructure</a>

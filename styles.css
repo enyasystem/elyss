@@ -52,6 +52,8 @@ button {
 }
 
 .site-header {
+  position: relative;
+  z-index: 20;
   width: 100%;
   border-bottom: 1px solid var(--border);
   background: var(--bg);
@@ -94,6 +96,11 @@ button {
   transition: opacity var(--transition-fast);
 }
 
+.nav-trigger {
+  appearance: none;
+  text-align: left;
+}
+
 .nav-link.is-active {
   color: var(--text-primary);
 }
@@ -126,6 +133,63 @@ button {
   font-size: 0.76rem;
   font-weight: 500;
   white-space: nowrap;
+}
+
+.mega-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  padding: 0 2rem;
+  background: var(--bg);
+  border-top: 1px solid var(--accent);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 150ms ease, visibility 150ms ease;
+}
+
+.mega-dropdown.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.mega-dropdown-shell {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.5rem;
+  width: min(100%, 96rem);
+  padding: 1.75rem 0 2rem;
+}
+
+.division-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-height: 7rem;
+  padding: 0 0 0 1.25rem;
+  border-left: 1px solid var(--border);
+  color: var(--text-primary);
+  transition: opacity var(--transition-fast);
+}
+
+.division-card.is-active {
+  border-left-color: var(--accent);
+}
+
+.division-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.division-card-copy {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.5;
 }
 
 .menu-toggle,
@@ -311,7 +375,7 @@ button {
   flex: 1;
   flex-direction: column;
   justify-content: center;
-  width: min(100%, 96rem);
+  width: min(100%, 45rem);
   margin: 0 auto;
   padding: 4rem 2rem;
 }
@@ -355,12 +419,10 @@ button {
   color: var(--text-primary);
   font-size: 0.95rem;
   font-weight: 400;
-  transition: color 200ms ease, opacity var(--transition-fast);
 }
 
 .hero-link:hover {
   color: var(--accent);
-  opacity: 1;
 }
 
 .hero-divider {
@@ -392,7 +454,16 @@ button {
     padding-inline: 1.25rem;
   }
 
+  .mega-dropdown {
+    padding-inline: 1.25rem;
+  }
+
+  .mega-dropdown-shell {
+    gap: 1rem;
+  }
+
   .hero-shell {
+    width: min(100%, 45rem);
     padding-inline: 1.25rem;
   }
 
@@ -422,6 +493,10 @@ button {
 
   .desktop-nav,
   .desktop-cta {
+    display: none;
+  }
+
+  .mega-dropdown {
     display: none;
   }
 
