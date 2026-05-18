@@ -102,17 +102,49 @@
           <a class="desktop-cta" href="#">Explore the Ecosystem</a>
         </div>
 
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="mobile-panel"
-          aria-label="Open navigation menu"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+        <div class="mobile-header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-pressed="true"
+            aria-label="Switch to light mode"
+          >
+            <span class="theme-toggle-icon theme-toggle-icon-sun" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="presentation">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v3"></path>
+                <path d="M12 19v3"></path>
+                <path d="M4.93 4.93l2.12 2.12"></path>
+                <path d="M16.95 16.95l2.12 2.12"></path>
+                <path d="M2 12h3"></path>
+                <path d="M19 12h3"></path>
+                <path d="M4.93 19.07l2.12-2.12"></path>
+                <path d="M16.95 7.05l2.12-2.12"></path>
+              </svg>
+            </span>
+            <span class="theme-toggle-icon theme-toggle-icon-moon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="presentation">
+                <path
+                  d="M20 14.5A8.5 8.5 0 0 1 9.5 4 9 9 0 1 0 20 14.5Z"
+                ></path>
+              </svg>
+            </span>
+            <span class="sr-only theme-toggle-label">Switch to light mode</span>
+          </button>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-panel"
+            aria-label="Open navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
 
       <div class="mega-dropdown" id="divisions-dropdown" aria-hidden="true">
@@ -347,37 +379,6 @@
             </div>
           </div>
         </nav>
-
-        <button
-          class="theme-toggle theme-toggle-mobile"
-          type="button"
-          data-theme-toggle
-          aria-pressed="true"
-          aria-label="Switch to light mode"
-        >
-          <span class="theme-toggle-icon theme-toggle-icon-sun" aria-hidden="true">
-            <svg viewBox="0 0 24 24" role="presentation">
-              <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v3"></path>
-              <path d="M12 19v3"></path>
-              <path d="M4.93 4.93l2.12 2.12"></path>
-              <path d="M16.95 16.95l2.12 2.12"></path>
-              <path d="M2 12h3"></path>
-              <path d="M19 12h3"></path>
-              <path d="M4.93 19.07l2.12-2.12"></path>
-              <path d="M16.95 7.05l2.12-2.12"></path>
-            </svg>
-          </span>
-          <span class="theme-toggle-icon theme-toggle-icon-moon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" role="presentation">
-              <path
-                d="M20 14.5A8.5 8.5 0 0 1 9.5 4 9 9 0 1 0 20 14.5Z"
-              ></path>
-            </svg>
-          </span>
-          <span class="sr-only theme-toggle-label">Switch to light mode</span>
-        </button>
-
         <a class="mobile-cta" href="#">Explore the Ecosystem</a>
       </div>
     </aside>
@@ -442,7 +443,15 @@
 
       <div class="footer-meta">
         <div class="footer-meta-shell">
-          <p class="footer-meta-copy">© 2026 COMPANY. All rights reserved.</p>
+          <div class="footer-meta-block">
+            <p class="footer-meta-copy">© 2026 COMPANY. All rights reserved.</p>
+            <p class="footer-meta-credit">
+              Built by
+              <a href="https://github.com/enyasystem" class="footer-link footer-link-accent">
+                Enya Elvis
+              </a>
+            </p>
+          </div>
           <div class="footer-meta-links">
             <a href="#" class="footer-link">Privacy</a>
             <a href="#" class="footer-link">Terms</a>
